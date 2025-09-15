@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 apiVersion: 1
 
 providers:
@@ -9,3 +10,16 @@ providers:
     editable: true
     options:
       path: /etc/grafana/provisioning/dashboards
+=======
+apiVersion: 1
+
+providers:
+  - name: 'default'
+    orgId: 1
+    folder: ''
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /etc/grafana/provisioning/dashboards
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6

@@ -1,7 +1,18 @@
+<<<<<<< HEAD
 services:
   backend:
     build: ./backend
     ports:
       - "4000:4000"
 
+=======
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./backend:/app
+    working_dir: /app
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6
     command: node server.js

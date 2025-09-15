@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 node_modules
 npm-debug.log
 .env
+=======
+node_modules
+npm-debug.log
+.env
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6

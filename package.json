@@ -1,5 +1,6 @@
 {
   "dependencies": {
+<<<<<<< HEAD
     "axios": "^1.11.0",
     "dotenv": "^17.2.2"
   },
@@ -13,4 +14,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC"
+=======
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.2"
+  }
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 global:
   scrape_interval: 15s
 
@@ -5,3 +6,12 @@ scrape_configs:
   - job_name: 'backend'
     static_configs:
       - targets: ['backend:4000']
+=======
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'backend'
+    static_configs:
+      - targets: ['backend:4000']
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6

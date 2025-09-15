@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "modules": [
     { "type": "RSI", "params": { "period": 14, "overbought": 70, "oversold": 30 } },
@@ -6,3 +7,13 @@
     { "type": "ExecutionLogic", "params": { "buy": "RSI < 30 && Sentiment > 0.5", "sell": "RSI > 70 && Sentiment < 0.5" } }
   ]
 }
+=======
+{
+  "modules": [
+    { "type": "RSI", "params": { "period": 14, "overbought": 70, "oversold": 30 } },
+    { "type": "EMA", "params": { "period": 21 } },
+    { "type": "SentimentFilter", "params": { "threshold": 0.5 } },
+    { "type": "ExecutionLogic", "params": { "buy": "RSI < 30 && Sentiment > 0.5", "sell": "RSI > 70 && Sentiment < 0.5" } }
+  ]
+}
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6

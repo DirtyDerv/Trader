@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 apiVersion: 1
 
 datasources:
@@ -7,3 +8,14 @@ datasources:
     url: http://prometheus:9090
     isDefault: true
     editable: true
+=======
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: true
+    editable: true
+>>>>>>> 2e924de90e3fbd26633bb9d1c25e7477b9ab36e6
