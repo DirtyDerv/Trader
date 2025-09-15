@@ -1,0 +1,37 @@
+{
+  "running": true,
+  "intervalMs": 15000,
+  "startingCash": 50,
+  "balance": 50,
+  "position": 0,
+  "entryPrice": null,
+  "lastAction": "hold",
+  "lastError": null,
+  "lastRun": "2025-09-10T18:39:09.395Z",
+  "cycles": 2,
+  "tradesToday": 0,
+  "pnlToday": 0,
+  "maxDailyLoss": 5,
+  "maxPosition": 50,
+  "cooldownMs": 0,
+  "nextAllowedTs": 1757529317685,
+  "arb": {
+    "enabled": true,
+    "last": null
+  },
+  "arbConfig": {
+    "enabled": true,
+    "symbol": "BTC",
+    "quote": "USDT",
+    "minNetSpreadPct": 0.25,
+    "notional": 25
+  },
+  "price": 113476.9,
+  "indicators": {
+    "price": 113476.9,
+    "RSI": 28.44,
+    "Sentiment": 0
+  },
+  "action": "hold",
+  "timestamp": "2025-09-10T18:39:09.395Z"
+}

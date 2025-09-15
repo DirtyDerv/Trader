@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SentinelSniper Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="./styles.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>SentinelSniper</h1>
+    <div class="status">
+      <span id="boot"></span>
+      <span id="runState" class="badge">idle</span>
+      <span id="lastRun" class="muted"></span>
+    </div>
+  </header>
+
+  <section class="controls">
+    <div class="control-group"><label>Interval (ms)</label><input id="intervalMs" type="number" value="15000" /></div>
+    <div class="control-group"><label>Starting cash</label><input id="startingCash" type="number" value="50" /></div>
+    <div class="control-group"><label>Cooldown (ms)</label><input id="cooldownMs" type="number" value="30000" /></div>
+    <div class="control-group"><label>Max daily loss</label><input id="maxDailyLoss" type="number" value="5" /></div>
+    <div class="control-group"><label>Max position</label><input id="maxPosition" type="number" value="50" /></div>
+    <div class="control-group"><label>Min net spread (%)</label><input id="minNetSpreadPct" type="number" value="0.25" step="0.05" /></div>
+    <div class="control-group"><label>Notional</label><input id="notional" type="number" value="25" /></div>
+    <div class="btn-row">
+      <button id="startBtn" class="primary">Start live</button>
+      <button id="stopBtn" class="danger">Stop</button>
+      <button id="pingBtn">Manual cycle</button>
+      <span id="cooldownText" class="muted"></span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>Price / RSI</h3>
+      <canvas id="priceChart"></canvas>
+    </div>
+    <div class="card">
+      <h3>Sentiment</h3>
+      <canvas id="sentimentChart"></canvas>
+    </div>
+    <div class="card">
+      <h3>Account</h3>
+      <div class="kv">
+        <div><span>Balance:</span><strong id="balance">-</strong></div>
+        <div><span>PNL Today:</span><strong id="pnlToday">-</strong></div>
+        <div><span>Trades Today:</span><strong id="tradesToday">-</strong></div>
+        <div><span>Cycles:</span><strong id="cycles">-</strong></div>
+        <div><span>Last action:</span><strong id="lastAction">-</strong></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Arbitrage</h3>
+      <div class="kv">
+        <div><span>Symbol:</span><strong id="arbSymbol">BTC/USDT</strong></div>
+        <div><span>Min net spread (%):</span><strong id="arbMin">0.25</strong></div>
+        <div><span>Notional:</span><strong id="arbNotional">25</strong></div>
+      </div>
+      <table class="table" id="arbTable">
+        <thead><tr><th>Buy</th><th>Sell</th><th>Gross %</th><th>Fees %</th><th>Net %</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Trades</h3>
+    <table class="table" id="tradesTable">
+      <thead>
+        <tr>
+          <th>Time</th><th>Type</th><th>Price</th><th>Notional</th><th>PNL</th><th>Balance</th><th>Position</th><th>Arb path</th><th>Net %</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h3>📊 Strategy Insights</h3>
+
+    <div>
+      <h4>Backtest Summary</h4>
+      <pre id="backtestSummary">Loading...</pre>
+    </div>
+
+    <div>
+      <h4>Recent Trades</h4>
+      <table class="table" id="backtestTable">
+        <thead>
+          <tr>
+            <th>Time</th><th>Price</th><th>RSI</th><th>Sentiment</th><th>Net %</th><th>Result</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h4>🧠 Gemini Feedback</h4>
+      <pre id="geminiFeedback">Loading...</pre>
+    </div>
+  </section>
+
+  <footer>
+    <span class="muted">SentinelSniper — live tactical telemetry</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.2"
+  },
+  "name": "sentinelsniper-app",
+  "description": "A full-stack web app for loading, editing, and visualizing trading strategies, trade logs, and sentiment feeds.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

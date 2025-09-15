@@ -1,0 +1,9 @@
+{
+  "models": [
+    { "name": "phi3:latest", "max_latency": 40 },
+    { "name": "phi3.5:latest", "max_latency": 70 },
+    { "name": "llama3:latest", "max_latency": 80 }
+  ],
+  "host": "http://192.168.0.14:11434",
+  "stream": false
+}

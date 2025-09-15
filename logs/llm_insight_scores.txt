@@ -1,0 +1,16 @@
+1757609620323 | phi3:mini | Score: 24 | ✅ High | Clarity: 8 | Relevance: 8 | Tactical: 8
+1757609979790 | phi3:mini | Score: 15 | ❌ Low | Clarity: 5 | Relevance: 5 | Tactical: 5
+1757610174598 | phi3:mini | Score: 18 | ⚠️ Medium | Clarity: 5 | Relevance: 5 | Tactical: 8
+1757610186061 | phi3:latest | Score: 18 | ⚠️ Medium | Clarity: 8 | Relevance: 5 | Tactical: 5
+1757610272550 | phi3.5:latest | Score: 24 | ✅ High | Clarity: 8 | Relevance: 8 | Tactical: 8
+1757610344714 | mistral:7b | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610428173 | llama3:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610658698 | phi3:mini | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610701807 | phi3:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610781460 | phi3.5:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610850293 | mistral:7b | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757610914672 | llama3:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757611172456 | phi3:mini | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757611346133 | phi3:mini | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757611385581 | phi3:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
+1757611420352 | phi3.5:latest | Score: 21 | ⚠️ Medium | Clarity: 5 | Relevance: 8 | Tactical: 8
