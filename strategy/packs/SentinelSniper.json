@@ -1,0 +1,10 @@
+{
+  "name": "SentinelSniper",
+  "indicators": ["RSI", "EMA", "Sentiment"],
+  "entryLogic": "If RSI < 30 and sentiment is bullish, enter long",
+  "exitLogic": "If RSI > 70 or sentiment turns bearish, exit",
+  "risk": {
+    "maxDrawdown": 0.05,
+    "stopLoss": 0.02
+  }
+}

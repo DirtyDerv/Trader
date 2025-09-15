@@ -15,10 +15,22 @@ mkdir -p strategy/packs
 mkdir -p modules
 mkdir -p backend/api
 mkdir -p logs
-touch strategy/packs/SentinelSniper.json
-touch logs/strategy.log
 
-echo "🧠 Adding strategy client..."
+# === Strategy Pack Template ===
+cat <<EOF > strategy/packs/SentinelSniper.json
+{
+  "name": "SentinelSniper",
+  "indicators": ["RSI", "EMA", "Sentiment"],
+  "entryLogic": "If RSI < 30 and sentiment is bullish, enter long",
+  "exitLogic": "If RSI > 70 or sentiment turns bearish, exit",
+  "risk": {
+    "maxDrawdown": 0.05,
+    "stopLoss": 0.02
+  }
+}
+EOF
+
+# === Strategy Client ===
 cat <<EOF > modules/strategy_client.py
 import requests
 import json
@@ -32,7 +44,7 @@ def log_strategy(strategy_name, trades_executed, pnl):
         f.write(f"{strategy_name} | Trades: {trades_executed} | PnL: {pnl}\\n")
 EOF
 
-echo "🧪 Adding backend endpoint stub..."
+# === Backend Logging Endpoint ===
 cat <<EOF > backend/api/log_strategy.py
 from flask import Flask, request
 
@@ -43,13 +55,16 @@ def log_strategy():
     data = request.json
     print(f"Logging strategy: {data}")
     return {"status": "ok"}, 200
+
+if __name__ == "__main__":
+    app.run(port=5000)
 EOF
 
-echo "📝 Writing README.md..."
+# === README ===
 cat <<EOF > README.md
 # SentinelSniper Bot
 
-A modular trading bot powered by LLM-driven strategy logic.  
+Modular trading bot powered by LLM-driven strategy logic.  
 Includes dynamic strategy packs, logging, and API endpoints for real-time feedback.
 
 ## Features

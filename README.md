@@ -1,6 +1,6 @@
 # SentinelSniper Bot
 
-A modular trading bot powered by LLM-driven strategy logic.  
+Modular trading bot powered by LLM-driven strategy logic.  
 Includes dynamic strategy packs, logging, and API endpoints for real-time feedback.
 
 ## Features
